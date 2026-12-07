@@ -1,0 +1,17 @@
+# build outputs (the dataset is published as a release asset, not in git)
+BrisbaneOSM.gdb/
+*.gdb/
+build_logs/
+logs/
+network_template.xml
+tod_windows.json
+
+# downloaded / cached inputs
+data/osm/
+data/clearance/
+data/tmr/link_profiles.json
+data/tmr/link_edges.json
+data/tmr/congestion_shapes.json
+
+__pycache__/
+*.pyc

@@ -1,0 +1,44 @@
+This repository contains two kinds of material under two licences.
+
+1. DATA: the Brisbane OSM car network dataset (BrisbaneOSM.gdb,
+   tod_windows.json, data/overrides.csv, data/traffic_params.json and every
+   other dataset built by these scripts)
+
+   The dataset is a derived database of OpenStreetMap and is made available
+   under the Open Data Commons Open Database License (ODbL) v1.0:
+   https://opendatacommons.org/licenses/odbl/1-0/
+
+   Any rights in individual contents of the database are licensed under the
+   Database Contents License: https://opendatacommons.org/licenses/dbcl/1-0/
+
+   Contains information from OpenStreetMap (© OpenStreetMap contributors)
+   and from the other public sources listed in ATTRIBUTION.md, which must be
+   credited as stated there.
+
+   The data is provided "as is", without warranty of any kind, as set out
+   in section 7 (Disclaimers) of the ODbL. It is not for navigation or
+   safety-critical use: see the Disclaimer in README.md.
+
+2. CODE: everything in scripts/ and tools/
+
+MIT License
+
+Copyright (c) 2026 Greentegro
+
+Permission is hereby granted, free of charge, to any person obtaining a copy
+of this software and associated documentation files (the "Software"), to deal
+in the Software without restriction, including without limitation the rights
+to use, copy, modify, merge, publish, distribute, sublicense, and/or sell
+copies of the Software, and to permit persons to whom the Software is
+furnished to do so, subject to the following conditions:
+
+The above copyright notice and this permission notice shall be included in all
+copies or substantial portions of the Software.
+
+THE SOFTWARE IS PROVIDED "AS IS", WITHOUT WARRANTY OF ANY KIND, EXPRESS OR
+IMPLIED, INCLUDING BUT NOT LIMITED TO THE WARRANTIES OF MERCHANTABILITY,
+FITNESS FOR A PARTICULAR PURPOSE AND NONINFRINGEMENT. IN NO EVENT SHALL THE
+AUTHORS OR COPYRIGHT HOLDERS BE LIABLE FOR ANY CLAIM, DAMAGES OR OTHER
+LIABILITY, WHETHER IN AN ACTION OF CONTRACT, TORT OR OTHERWISE, ARISING FROM,
+OUT OF OR IN CONNECTION WITH THE SOFTWARE OR THE USE OR OTHER DEALINGS IN THE
+SOFTWARE.

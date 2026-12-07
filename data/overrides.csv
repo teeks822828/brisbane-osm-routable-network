@@ -1,0 +1,9 @@
+fix_id,osm_type,osm_id,action,key,value,reason
+mt_lindesay_sb_1,way,45730121,set_tag,oneway,yes,"Mount Lindesay Hwy: separate southbound carriageway with no oneway tag (aerial imagery, 2026 street-level photos, local knowledge)"
+mt_lindesay_sb_2,way,570990154,set_tag,oneway,-1,"Mount Lindesay Hwy: southbound carriageway drawn northwards (aerial imagery, 2026 street-level photos)"
+mt_lindesay_sb_2,way,570990155,set_tag,oneway,-1,"Mount Lindesay Hwy: southbound carriageway drawn northwards (aerial imagery, 2026 street-level photos)"
+grace_st_two_way,way,10305714,set_tag,oneway,,"Short cul-de-sac tagged one-way, which leaves no legal way out; two-way (aerial imagery, local knowledge)"
+oneway_middle_two_way,way,1058265130,set_tag,oneway,,"Undivided middle section tagged one-way; two-way (aerial imagery, local knowledge)"
+moggill_rd_uturn_link,way,1172874034,set_tag,oneway,yes,"Moggill Rd, Bellbowrie: U-turn link is exit-only, from the southern road to the northern road (Mapillary NO ENTRY sign detections, local knowledge)"
+mcewan_st_right_turn,relation,6580410,drop,,,"McEwan St: outdated no_right_turn; marked right-turn lane (OSM turn:lanes), right turn is legal (local knowledge)"
+woodlinks_way_right_turn,relation,13478657,drop,,,"Woodlinks Way: outdated no_right_turn; marked right-turn lane (OSM turn:lanes), right turn is legal (local knowledge)"
