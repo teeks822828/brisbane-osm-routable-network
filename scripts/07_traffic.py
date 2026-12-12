@@ -1,4 +1,4 @@
-"""Step 4b: historical traffic tables for BrisbaneOSM_ND (Esri DailyProfiles
+"""Step 4b: historical traffic tables for BrisbaneOSM_ND (Network Analyst DailyProfiles
 model, as in the Network Analyst tutorial data), from TMR Bluetooth link
 travel times (2022-23 release, Feb-Jul 2023 months).
 

@@ -2,7 +2,7 @@
 
 Pure Python (no arcpy) so it can be unit-tested.
 
-Speed factors follow the Esri DailyProfiles convention: travel time on an
+Speed factors follow the Network Analyst DailyProfiles convention: travel time on an
 edge in slot k = free-flow time / factor[k].  Slot k = 15-minute interval
 starting k*15 minutes after midnight (96 slots).
 

@@ -57,7 +57,7 @@ DEFAULT_SPEED = {          # km/h when maxspeed is missing
 }
 SERVICE_SPEED = {"parking_aisle": 10, "driveway": 10, "drive-through": 10}
 
-HIERARCHY = {  # Esri hierarchy 1 = major ... 3 = local
+HIERARCHY = {  # Hierarchy 1 = major ... 3 = local
     "motorway": 1, "motorway_link": 1, "trunk": 1, "trunk_link": 1,
     "primary": 2, "primary_link": 2, "secondary": 2, "secondary_link": 2,
     "busway": 2, "bus_guideway": 2,

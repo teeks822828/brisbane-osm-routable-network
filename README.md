@@ -14,7 +14,7 @@ This is a routable car (and bus) network for Brisbane, for ArcGIS Pro Network An
 - **It will contain errors.** Expect wrong or missing turn restrictions, wrong one-way streets, missing closures, roadworks and new roads, wrong speeds or height limits, and data that has gone out of date.
 - **Always check on the ground, and obey road signs, signals and the law.** Where the network and the road disagree, the road is right.
 - **The authors and contributors accept no liability** for any loss, damage, injury or cost from any use or misuse of the dataset or code, by you or anyone else.
-- This is an **independent project**. It isn't affiliated with, endorsed by or supported by any government agency, council, transport authority, Esri or OpenStreetMap. Data from public sources is used under their open licences (see [ATTRIBUTION.md](ATTRIBUTION.md)). That use doesn't mean those publishers endorse this project.
+- This is an **independent project**. It isn't affiliated with, endorsed by or supported by any government agency, council, transport authority, software vendor or OpenStreetMap. Data from public sources is used under their open licences (see [ATTRIBUTION.md](ATTRIBUTION.md)). That use doesn't mean those publishers endorse this project.
 
 ## The dataset
 

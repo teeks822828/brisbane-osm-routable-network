@@ -912,7 +912,7 @@ C_MAX_TURN_EDGES = 8
 
 
 def resolve_turn_conflicts(turns: list):
-    """Esri turns cannot use an edge as an interior edge of one turn and the
+    """Network Analyst turns cannot use an edge as an interior edge of one turn and the
     first/last edge of another, and duplicates are rejected. Accept turns
     greedily, simple 2-edge turns first, and return (kept, dropped)."""
     seen = set()

@@ -3,7 +3,7 @@
 Reads data/osm/brisbane_extract.pkl (from 01_extract_osm.py), applies the
 car rules in osm_rules.py, writes:
   Transport/Streets   split at shared OSM nodes only, attributes + z-levels
-  Transport/Turns     Esri turn feature class from OSM restrictions
+  Transport/Turns     turn feature class from OSM restrictions
   build_logs/turns_unconverted.csv   OSM restrictions that could not be
                                      converted to turns
   build_logs/build_stats.json
@@ -265,7 +265,7 @@ def main() -> None:
         lon, lat = seg.coords[0]
         bad.append(R.Unconverted(t.rel_id, t.rtype, lon, lat,
                                  "multi-edge turn clashes with another turn "
-                                 "on the same edges (Esri turn model)"))
+                                 "on the same edges (Network Analyst turn model)"))
     print(f"turn features {len(turns)}  unconverted {len(bad)}  "
           f"covered by U-turn policy {policy}")
     arcpy.env.overwriteOutput = True

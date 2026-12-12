@@ -54,7 +54,7 @@ ATTRS = [
      [("Restriction Usage", 2)], False),
     ("Hierarchy", "Hierarchy", "Integer", "Unknown", [], False),
 ]
-# historical traffic (Esri tutorial layout): length for the evaluator,
+# historical traffic (standard Network Analyst layout): length for the evaluator,
 # weekday/weekend fallbacks and the time-aware TravelTime cost
 TRAFFIC_ATTRS = [
     ("Meters", "Cost", "Double", "Meters", [], False),
@@ -315,7 +315,7 @@ def default_value(dtype):
     return "0", "xs:double"
 
 
-# Global turn delay (Esri evaluator, as in Pro's Indoors templates).
+# Global turn delay evaluator (as in Pro's Indoors templates).
 # Road categories come from the Hierarchy attribute: 1 = primary
 # (motorway/trunk), 2 = secondary (primary/secondary roads), 3 = local;
 # "Major" = primary or secondary.  Queensland drives on the left, so RIGHT
@@ -324,7 +324,7 @@ def default_value(dtype):
 # turning seconds.  (angle, from, to, cross, seconds) - specific rows first.
 GLOBAL_TURN = "{CE072DE5-8C43-4D4F-945B-5FCEB34A7281}"
 TURN_DELAY_ATTRS = {"Minutes", "TravelTime"}
-# Esri's road categories come from the Hierarchy attribute: Primary = 1
+# Network Analyst road categories come from the Hierarchy attribute: Primary = 1
 # (motorway / trunk), Secondary = 2 (primary / secondary), Local = 3.
 # From/To take Local / Secondary / Primary; the cross category takes None /
 # Local / Major (= primary or secondary) / Any.  Rows match top-down.
@@ -449,7 +449,7 @@ def _root_namespaces(xml_path):
 
 
 def add_traffic_data(root):
-    """TrafficData block copied from the Esri tutorial (SanFrancisco.gdb)
+    """TrafficData block following the standard Network Analyst layout
     with 15-minute slices instead of 5."""
     td = ET.Element("TrafficData")
     td.set(f"{{{XSI}}}type", "typens:TrafficData")
