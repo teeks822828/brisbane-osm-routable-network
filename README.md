@@ -90,6 +90,8 @@ The steps are:
 10. **network2:** build the final network.
 11. **clean:** strip local paths from the gdb metadata and compact it.
 
+The OSM download is about 1 GB, and Geofabrik can be slow at times. If it is, download https://download.geofabrik.de/australia-oceania/australia/australia-latest.osm.pbf yourself, save it as `data/osm/australia-latest.osm.pbf` (create the folder if needed), and run with `--skip-download`.
+
 Close ArcGIS Pro (or remove the network layers) first: the network dataset is deleted and rebuilt. Build statistics go to `build_logs/` and run logs to `logs/`.
 
 The TMR Bluetooth CSVs are in `data/tmr/`. To use newer months, download them from the TMR dataset (see ATTRIBUTION.md) into the same folder.

@@ -37,7 +37,7 @@ import requests
 sys.path.insert(0, os.path.dirname(os.path.abspath(__file__)))
 import config as C  # noqa: E402
 
-PBF_URL = "https://download.geofabrik.de/australia-oceania/australia-latest.osm.pbf"
+PBF_URL = "https://download.geofabrik.de/australia-oceania/australia/australia-latest.osm.pbf"
 PY = sys.executable
 HERE = os.path.dirname(os.path.abspath(__file__))
 STEPS = ["download", "extract", "streets", "clearance", "network", "tmr",
@@ -57,6 +57,7 @@ def download(log):
     if os.path.exists(C.PBF) and md5(C.PBF) == remote:
         log(f"PBF unchanged (md5 {remote}); skip download")
         return
+    os.makedirs(os.path.dirname(C.PBF), exist_ok=True)
     tmp = C.PBF + ".part"
     with requests.get(PBF_URL, stream=True, timeout=600) as r:
         r.raise_for_status()
